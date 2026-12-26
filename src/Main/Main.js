@@ -14,13 +14,13 @@ const Main = () => {
             <div className="title-info">
               Your Guitar Learning Journey Starts Here
             </div>
-            <button
+            {/* <button
               type="button"
               className="support"
               onClick={() => setShowSupportModal(true)}
             >
               Support This Project
-            </button>
+            </button> */}
           </div>
           <div id="page-1">
             <div className="page-indicator">Page 1</div>
